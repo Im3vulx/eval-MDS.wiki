@@ -1,6 +1,6 @@
 ## ✅ Résultat de l'évaluation
 
-### Partie GIT / Github **4.5**/10
+### Partie GIT / Github **4.75**/10
 - Création de 7 branches : 
     * Le menu **0.5**/1
     * Le bloc header **0.5**/1 
@@ -10,7 +10,7 @@
     * Le bloc contact **0.5**/1
     * Le bloc footer **0.5**/1
 - Création d'un ReadMe complet **1**/1
-- Réussir à merger les branches dans la branche main **0**/2
+- Réussir à merger les branches dans la branche main **0,25**/2
 
 
 Pour rappel la création d'une branche doit contenir :
@@ -20,10 +20,10 @@ Pour rappel la création d'une branche doit contenir :
     - Une personne associée à la branche (sur la droite)
     - Un label : A faire, En cours, Fini (sur la droite)
 
-### Partie Code **7**/10
+### Partie Code **7,5**/10
 - Respect de la sémantique HTML CSS **4.5**/6
 - Respect de la charte graphique **1**/1
-- Intégration des typographies, images... **0**/1
+- Intégration des typographies, images... **0.5**/1
 - Indentation, commentaires, architecture (dossiers bien rangés, fichiers ...) **1.5**/2
 
 ### Bonus 
@@ -32,8 +32,8 @@ Pour rappel la création d'une branche doit contenir :
     * Autres démarches (exemple : merge request, ...) sera récompensés
 
 ### Total des points
-- Github : **4.5**/10
-- Partie Code : **7**/10
+- Github : **4.75**/10
+- Partie Code : **7,5**/10
 - Bonus : **1.25**
 
-Total : **11.5**
+Total : **12.25**
